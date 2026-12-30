@@ -21,6 +21,4 @@ Coursework and self-study in Python and R from 2022 to 2024, organised by year. 
 - [bigdataanalyticsmedical](https://github.com/sriyaadiraju/bigdataanalyticsmedical): medical question answering with big data tools
 
 ## Notes
-
-- Datasets aren't included, so most files need their data to run
-- These are learning files, kept as I wrote them; some are unfinished
+This from my work during my Master's program at Boston University. No test questions here.
